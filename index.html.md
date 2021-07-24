@@ -1,1 +1,1 @@
-Welcome to the demo-niro wiki!
+![aa](E:\Nirosha\WebsiteDevelopment\fashion.jpg)Welcome to the demo-niro wiki!
